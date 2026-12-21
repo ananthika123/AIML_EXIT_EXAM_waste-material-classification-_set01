@@ -1,0 +1,26 @@
+{
+  "model_type": "mobilenet",
+  "class_names_in_model_order": [
+    "cardboard",
+    "glass",
+    "metal",
+    "paper",
+    "plastic",
+    "trash"
+  ],
+  "class_to_index": {
+    "cardboard": 0,
+    "glass": 1,
+    "metal": 2,
+    "paper": 3,
+    "plastic": 4,
+    "trash": 5
+  },
+  "input_size": [
+    224,
+    224
+  ],
+  "input_color": "RGB",
+  "app_preprocessing": "Resize with padding to 224x224, then scale pixels to [0, 1].",
+  "model_preprocessing": "Preprocessing/augmentation layers are included in the saved model."
+}
